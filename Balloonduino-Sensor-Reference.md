@@ -4,10 +4,10 @@
 | MCP9808         | Temperature 2      | i2c       | 0x1B    |
 | ADS1015         | Analog-to-Digital  | i2c       | 0x4A    |
 | TCA9535         | IO Expander        | i2c       | 0x27    |
-| SSCMNNN030PA2A3 | Pressure Sensor    | i2c       | 0x28    |
+| SSCMNNN030PA2A3 | Pressure           | i2c       | 0x28    |
 | BNO055          | Orientation and IMU| i2c       | 0x29    |
 | DS1307          | Real Time Clock    | i2c       | 0x68    |
-| BME280          | Pressure Sensor    | i2c       | 0x76    |
+| BME280          | Pressure           | i2c       | 0x76    |
 
 
 | Device   | Signal       | Expander channel |
