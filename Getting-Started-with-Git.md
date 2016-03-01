@@ -8,7 +8,7 @@ Install the [GitHub desktop client](https://desktop.github.com/), then read the 
 
 `git checkout BLD-XXX-Branch-name`
 
-* Make your changes (using your editor or IDE of choice)
+* **Make** your changes (using your editor or IDE of choice)
 
 * **Commit** your changes (wrap them up into an easy list of changes to push) with a message describing your changes
 
