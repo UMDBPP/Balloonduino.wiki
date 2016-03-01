@@ -14,6 +14,6 @@ Install the [GitHub desktop client](https://desktop.github.com/), then read the 
 
 `git commit -a -m "Here is a description of what I changed"`
 
-5. **Pull** any remote changes and then **Push** your changes (the Sync button in the GUI)
+5. **Pull** any changes other people have made and then **Push** your own changes to GitHub (the Sync button in the GUI)
 
 `git pull && git push`
