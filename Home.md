@@ -1,1 +1,1 @@
-[Getting Started](https://github.com/UMDBPP/Balloonduino/wiki/Getting-Started)
+[Getting Started with Git](https://github.com/UMDBPP/Balloonduino/wiki/Getting-Started)
