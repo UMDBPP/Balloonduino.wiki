@@ -2,7 +2,7 @@
 |-----------------|--------------------|-----------|---------|
 | MCP9808         | Temperature 1      | i2c       | 0x1A    |
 | MCP9808         | Temperature 2      | i2c       | 0x1B    |
-| ADS1015         | Analog <-> Digital | i2c       | 0x4A    |
+| ADS1015         | Analog to Digital  | i2c       | 0x4A    |
 | TCA9535         | IO Expander        | i2c       | 0x27    |
 | SSCMNNN030PA2A3 | Pressure           | i2c       | 0x28    |
 | BNO055          | Orientation and IMU| i2c       | 0x29    |
