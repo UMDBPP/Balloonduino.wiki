@@ -1,13 +1,13 @@
-| Device          | Function        | Interface | Address |
-|-----------------|-----------------|-----------|---------|
-| MCP9808         | Temp 1          | i2c       | 0x1A    |
-| MCP9808         | Temp 2          | i2c       | 0x1B    |
-| ADS1015         | 4xADC           | i2c       | 0x4A    |
-| TCA9535         | IO Expander     | i2c       | 0x27    |
-| SSCMNNN030PA2A3 | Pressure Sensor | i2c       | 0x28    |
-| BNO055          | IMU             | i2c       | 0x29    |
-| DS1307          | RTC             | i2c       | 0x68    |
-| BME280          | Pressure Sensor | i2c       | 0x76    |
+| Device          | Function           | Interface | Address |
+|-----------------|--------------------|-----------|---------|
+| MCP9808         | Temperature 1      | i2c       | 0x1A    |
+| MCP9808         | Temperature 2      | i2c       | 0x1B    |
+| ADS1015         | Analog-to-Digital  | i2c       | 0x4A    |
+| TCA9535         | IO Expander        | i2c       | 0x27    |
+| SSCMNNN030PA2A3 | Pressure Sensor    | i2c       | 0x28    |
+| BNO055          | IMU                | i2c       | 0x29    |
+| DS1307          | Real Time Clock    | i2c       | 0x68    |
+| BME280          | Pressure Sensor    | i2c       | 0x76    |
 
 
 | Device   | Signal       | Expander channel |
