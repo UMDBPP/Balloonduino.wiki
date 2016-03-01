@@ -15,7 +15,7 @@
 | LTC3111  | PWM/SYNC     | P00              |
 | Micro SD | SD_CD        | P01              |
 | BNO055   | BNO055_INT   | P02              |
-| BNO056   | BNO055_RESET | P03              |
+| BNO055   | BNO055_RESET | P03              |
 | XBEE     | XBEE_RESET   | P04              |
 | XBEE     | XBEE_DTR     | P05              |
 | XBEE     | XBEE_CTS     | P06              |
