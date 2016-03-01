@@ -7,7 +7,7 @@
 | SSCMNNN030PA2A3 | Pressure           | i2c       | 0x28    |
 | BNO055          | Orientation and IMU| i2c       | 0x29    |
 | DS1307          | Real Time Clock    | i2c       | 0x68    |
-| BME280          | Pressure           | i2c       | 0x76    |
+| BME280          | Pressure, Humidity | i2c       | 0x76    |
 
 
 | Device   | Signal       | Expander channel |
