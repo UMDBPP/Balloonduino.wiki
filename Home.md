@@ -19,4 +19,5 @@ Make your changes (using your editor or IDE of choice)
 `git commit -a -m "Here is a description of what I changed"`
 
 **Push** your changes
+
 `git push`
