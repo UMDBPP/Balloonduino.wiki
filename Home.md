@@ -1,1 +1,1 @@
-Welcome to the Balloonduino wiki!
+[Getting Started](https://github.com/UMDBPP/Balloonduino/wiki/Getting-Started)
