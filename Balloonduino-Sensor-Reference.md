@@ -1,27 +1,29 @@
 | Device          | Function        | Interface | Address |
 |-----------------|-----------------|-----------|---------|
-| BNO055          | IMU             | i2c       | 0x29    |
-| BMP280          | Pressure Sensor | i2c       | 0x76    |
-| DS1307          | RTC             | i2c       | 0x68    |
-| SSCMNNN030PA2A3 | Pressure Sensor | i2c       | 0x28    |
 | MCP9808         | Temp 1          | i2c       | 0x1A    |
 | MCP9808         | Temp 2          | i2c       | 0x1B    |
 | ADS1015         | 4xADC           | i2c       | 0x4A    |
 | TCA9535         | IO Expander     | i2c       | 0x27    |
+| SSCMNNN030PA2A3 | Pressure Sensor | i2c       | 0x28    |
+| BNO055          | IMU             | i2c       | 0x29    |
+| DS1307          | RTC             | i2c       | 0x68    |
+| BME280          | Pressure Sensor | i2c       | 0x76    |
+
 
 | Device   | Signal       | Expander channel |
 |----------|--------------|------------------|
-| ADS1015  | ADC_ALRT     | P10              |
-| MCP9808  | T1_ALRT      | P11              |
-| MCP9808  | T2_ALRT      | P12              |
+| LTC3111  | PWM/SYNC     | P00              |
+| Micro SD | SD_CD        | P01              |
+| BNO055   | BNO055_INT   | P02              |
+| BNO056   | BNO055_RESET | P03              |
 | XBEE     | XBEE_RESET   | P04              |
 | XBEE     | XBEE_DTR     | P05              |
 | XBEE     | XBEE_CTS     | P06              |
 | XBEE     | XBEE_RTS     | P07              |
-| BNO055   | BNO055_INT   | P02              |
-| BNO056   | BNO055_RESET | P03              |
-| Micro SD | SD_CD        | P01              |
-| LTC3111  | PWM/SYNC     | P00              |
+| ADS1015  | ADC_ALRT     | P10              |
+| MCP9808  | T1_ALRT      | P11              |
+| MCP9808  | T2_ALRT      | P12              |
+
 
 | Signal      | Pin |
 |-------------|-----|
