@@ -10,7 +10,10 @@ Install the [GitHub desktop client](https://desktop.github.com/), then read the 
 
 5. **Pull** any changes other people have made and then **Push** your own changes to GitHub (the Sync button in the GUI)
 
-1. `git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/`
-2. `git checkout BLD-XXX-Branch-name`
-3. `git commit -a -m "Here is a description of what I changed"`
-4. `git pull && git push`
+`git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/`
+
+`git checkout BLD-XXX-Branch-name`
+
+`git commit -a -m "Here is a description of what I changed"`
+
+`git pull && git push`
