@@ -1,7 +1,3 @@
-Welcome to the Balloonduino wiki!
-
-# How to get started with Git
-
 Install the [GitHub desktop client](https://desktop.github.com/), then read the steps below for what to do in the GUI (ignore the command line commands)
 
 **Clone** the Balloonduino repository to your local workspace (make sure to specify your workspace location on your computer)
