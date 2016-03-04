@@ -4,9 +4,9 @@ It works like this: first, you **clone** the remote repository from GitHub to yo
 
 Repositories can have different **branches**, which are separate parallel copies of the repository, usually used for multiple teams to work on separate issues or features. Once these issues / features are fixed / implemented, branches can be **merged** back into the master branch. Common convention when working with Git is to have a **master** branch, for the current stable codebase, a **development** branch, for the newer features that haven't been fully tested yet, and a multitude of other branches for issues, features, or teams.
 
-To get started, install the [GitHub desktop application](https://desktop.github.com/), then read the steps below (ignore the command line commands unless you want to use the command line in place of the GUI). On Windows, the GitHub desktop app also installs a pseudo-Bash Git shell, so you don't have to muck about in the strangeness that is the Windows command line.
-
 ---
+
+To get started, install the [GitHub desktop application](https://desktop.github.com/), then read the steps below (ignore the command line commands unless you want to use the command line in place of the GUI). On Windows, the GitHub desktop app also installs a pseudo-Bash Git shell, so you don't have to muck about in the strangeness that is the Windows command line.
 
 1. **Clone** the Balloonduino repository to your local workspace (make sure to specify your desired workspace location on your computer)
 
