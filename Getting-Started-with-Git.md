@@ -12,7 +12,7 @@ To get started, install the [GitHub desktop application](https://desktop.github.
 
         git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/
 
-2. **Checkout** the specific branch for this issue (this switches your local clone to that branch)
+2. **Checkout** the specific branch for your issue (this switches your local clone to that branch)
 
         git checkout BLD-XXX-Branch-name
 
