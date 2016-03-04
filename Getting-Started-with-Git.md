@@ -10,12 +10,14 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
         git checkout BLD-XXX-Branch-name
 
-3. **Make** your changes (using your editor or IDE of choice)
+3. **Make** your changes (using your editor or IDE of choice), then you can run status to see all your changes by file
+
+        git status
 
 4. **Commit** your changes (wrap them up into an easy list of changes to push) with a message describing your changes
 
         git commit -a -m "Here is a description of what I changed"
 
-5. **Pull** any changes other people have made and then **Push** your own changes to GitHub (Pull and Push are combined into the Sync button in the GUI). Make sure you are on the right branch (you can run 'git status'), or you may make unintended changes to someone else's work!
+5. **Pull** any changes other people have made and then **Push** your own changes to GitHub (Pull and Push are combined into the Sync button in the GUI). Make sure you are on the right branch or you may make unintended changes to someone else's work!
 
         git pull && git push
