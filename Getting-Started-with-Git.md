@@ -10,7 +10,7 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
         git checkout BLD-XXX-Branch-name
 
-3. **Make** your changes (using your editor or IDE of choice), then you can run status to see all your changes by file
+3. **Make** your changes (using your editor or IDE of choice), then you can run **status** to see all your changes by file
 
         git status
 
