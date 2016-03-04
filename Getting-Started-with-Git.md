@@ -18,6 +18,6 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
         git commit -a -m "Here is a description of what I changed"
 
-5. **Pull** any changes other people have made and then **push** your own changes to GitHub (Pull and Push are combined into the Sync button in the GUI). Make sure you are on the right branch or you may make unintended changes to someone else's work!
+5. **Pull** any changes or new branches other people have made and then **Push** your own changes to GitHub (Pull and Push are combined into the Sync button in the GUI). Make sure you are on the right branch or you may make unintended changes to someone else's work!
 
         git pull && git push
