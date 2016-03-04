@@ -1,19 +1,29 @@
-Install the [GitHub desktop client](https://desktop.github.com/), then read the steps below (ignore the command line commands unless you want to use the Git Shell instead of the GUI)
+Install the [GitHub desktop application](https://desktop.github.com/), then read the steps below (ignore the command line commands unless you want to use the command line in place of the GUI). On Windows, the GitHub desktop app also installs a pseudo-Bash Git shell, so you don't have to muck about in the strangeness that is the Windows command line.
+
+---
 
 * **Clone** the Balloonduino repository to your local workspace (make sure to specify your desired workspace location on your computer)
 
-`git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/`
+'git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/'
+
+---
 
 * **Checkout** the specific branch for this issue (this switches your local clone to that branch)
 
-`git checkout BLD-XXX-Branch-name`
+'git checkout BLD-XXX-Branch-name'
+
+---
 
 * **Make** your changes (using your editor or IDE of choice)
 
+---
+
 * **Commit** your changes (wrap them up into an easy list of changes to push) with a message describing your changes
 
-`git commit -a -m "Here is a description of what I changed"`
+'git commit -a -m "Here is a description of what I changed"'
+
+---
 
 * **Pull** any changes other people have made and then **Push** your own changes to GitHub (Pull and Push are combined into the Sync button in the GUI)
 
-`git pull && git push`
+'git pull && git push'
