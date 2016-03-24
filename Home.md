@@ -18,7 +18,7 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
 2. **Checkout** the specific branch for your issue (this switches your local clone to that branch)
 
-        git checkout BLD-XXX-Branch-name
+        git checkout branch-name
 
 3. **Make** your changes (using your editor or IDE of choice), then you can run **status** to see all your changes by file
 
