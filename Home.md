@@ -28,7 +28,7 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
         git status
 
-4. **Commit** your changes (wrap them up into an easy delta) with a message describing your changes
+4. **Commit** your changes (wrap them up into an easy delta) with a descriptive message
 
         git commit -a -m "Here is a description of what I changed"
 
