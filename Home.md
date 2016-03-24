@@ -12,7 +12,7 @@ Repositories can have different **branches**, which are separate parallel instan
 
 Install the [GitHub desktop application](https://desktop.github.com/), then read the steps below (ignore the command line commands, unless you prefer to use the command line instead of a graphical interface). On Windows, the GitHub desktop app also installs a Git shell with simple Bash commands, so you don't have to muck about in the strangeness that is the Windows command line.
 
-1. **clone** the Balloonduino repository to your local workspace (make sure to specify your desired workspace location on your computer).
+1. **Clone** the Balloonduino repository to your local workspace (make sure to specify your desired workspace location on your computer).
 
         git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/
 
@@ -20,7 +20,7 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
         git branch -a
 
-2. **checkout** the branch you want to work on (this switches your local files to that branch)
+2. **Checkout** the branch you want to work on (this switches your local files to that branch)
 
         git checkout branch-name
 
@@ -28,10 +28,10 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
         git status
 
-4. **commit** your changes (wrap them up into an easy delta) with a message describing your changes
+4. **Commit** your changes (wrap them up into an easy delta) with a message describing your changes
 
         git commit -a -m "Here is a description of what I changed"
 
-5. **pull** any changes or new branches other people have made and then **push** your own changes to GitHub (Pull and Push are combined into the Sync button in the GUI). Make sure you are on the right branch or you may make unintended changes to someone else's work!
+5. **Pull** any changes or new branches other people have made and then **push** your own changes to GitHub (Pull and Push are combined into the Sync button in the GUI). Make sure you are on the right branch or you may make unintended changes to someone else's work!
 
         git pull && git push
