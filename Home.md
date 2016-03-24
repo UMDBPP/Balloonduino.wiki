@@ -16,7 +16,7 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
         git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/
 
-2. Get to know the **branch**es for this repository and choose which one to work on
+2. Get to know the **branch**es for the repository you just cloned, and figure out which one you want to work on
 
         git branch -a
 
