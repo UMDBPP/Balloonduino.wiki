@@ -20,7 +20,7 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
         git branch -a
 
-2. **Checkout** the branch you want to work on (this switches your local clone to that branch)
+2. **Checkout** the branch you want to work on (this switches your local files to that branch)
 
         git checkout branch-name
 
