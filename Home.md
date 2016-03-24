@@ -1,6 +1,6 @@
 ##What Is Git?
 
-Git is your very best friend. It's a very easy way for a lot of people to work on the same files at once without conflict and with a detailed history of all changes. 
+It's a very easy way for a lot of people to work on the same files at once without conflict and with a detailed history of all changes. 
 
 It works like this: first, you **clone** the remote repository from GitHub, which makes a local copy of all the files and version history on your own computer. Then, you make the changes you want to make to your local copy, and wrap up all your changes into a packaged difference file called a **commit**, to which you can attach a message describing what you've changed. Once you've made one (or several) commits, you can then **push** all the commits to GitHub, which is when your changes travel back to the remote repository and are applied for everyone to see. Git will automatically resolve most conflicts with changes that other people have made in the meantime.
 
