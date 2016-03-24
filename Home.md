@@ -12,7 +12,7 @@ Repositories can have different **branches**, which are separate parallel instan
 
 Install the [GitHub desktop application](https://desktop.github.com/), then read the steps below (ignore the command line commands, unless you prefer to use the command line instead of a graphical interface). On Windows, the GitHub desktop app also installs a Git shell with simple Bash commands, so you don't have to muck about in the strangeness that is the Windows command line.
 
-1. **Clone** the Balloonduino repository to your local workspace (make sure to specify your desired workspace location on your computer)
+1. **clone** the Balloonduino repository to your local workspace (make sure to specify your desired workspace location on your computer).
 
         git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/
 
