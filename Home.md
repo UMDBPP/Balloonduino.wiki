@@ -24,7 +24,7 @@ Install the [GitHub desktop application](https://desktop.github.com/), then read
 
         git checkout branch-name
 
-3. After you make your changes (using your editor or IDE of choice), check the **status** to view all changed files
+3. After you make your changes (using your editor or IDE of choice), check the **status** of your changed files, and make sure you haven't made any unintended changes
 
         git status
 
