@@ -10,7 +10,7 @@ Repositories can have different **branches**. Branches are separate parallel ins
 
 ##Getting Started
 
-Install the [GitHub Desktop application](https://desktop.github.com/), then read the steps below. GitHub Desktop installs a GUI (graphical user interface) for using Git, as well as a command line application for more traditional Git use. Below each step is a code box with the relevant command. It is not necessary to know or use these commands if you use the GUI, but it helps to understand the traditional Git interface in case you need to perform more advanced Git actions like conflict resolution or rebasing. On Windows, the installer also installs a simple Bash shell, so these commands will work there as well.
+Install the [GitHub Desktop application](https://desktop.github.com/), then read the steps below. GitHub Desktop installs a GUI (graphical user interface) for using Git, as well as a command line application for more traditional Git use. Below each step is a code box with the relevant command. It is not necessary to know or use these commands if you use the GUI, but it helps to understand the traditional Git interface in case you need to perform more advanced Git actions like conflict resolution or rebasing. On Windows, it also installs a simple Bash shell, so these commands will work there as well.
 
 1. **Clone** the Balloonduino repository to your local workspace (make sure to specify your desired workspace location on your computer).
 
