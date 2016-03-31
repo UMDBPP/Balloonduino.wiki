@@ -16,19 +16,19 @@ Install the [GitHub Desktop application](https://desktop.github.com/), then read
 
         git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/
 
-2. Get to know the **branch**es for the repository you just cloned, and figure out which one you want to work on
+2. Get to know the **branch**es for the repository you just cloned, and figure out which one you want to work on.
 
         git branch -a
 
-2. **Checkout** the branch you want to work on (this switches your local files to that branch)
+2. **Checkout** the branch you want to work on (this switches your local files to that branch).
 
         git checkout branch-name
 
-3. After you make your changes (using your editor or IDE of choice), check the **status** of your changed files, and make sure you haven't made any unintended changes
+3. After you make your changes (using your editor or IDE of choice), check the **status** of your changed files, and make sure you haven't made any unintended changes.
 
         git status
 
-4. **Commit** your changes (wrap them up into an easy delta) with a descriptive message
+4. **Commit** your changes (wrap them up into an easy delta) with a descriptive message.
 
         git commit -a -m "Here is a description of what I changed"
 
