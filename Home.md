@@ -10,28 +10,34 @@ Repositories can have different **branches**. Branches are separate parallel ins
 
 ##Getting Started
 
-Install the [GitHub desktop application](https://desktop.github.com/), then read the steps below (the commands in the boxes are for if you prefer to use the command line instead of a graphical interface). On Windows, the GitHub desktop app also installs a Git shell with simple Bash commands, so you don't have to muck about in the strangeness that is the Windows command line.
+Install the [GitHub Desktop application](https://desktop.github.com/), then read the steps below. GitHub Desktop installs a GUI (graphical user interface) for using Git, as well as a command line application for more traditional Git use with commands. Below each step is a code box with the relevant command. It is not necessary to know or use these commands if you use the GUI, but it helps to understand the traditional Git interface in case you need to perform more advanced Git actions like conflict resolution or rebasing. On Windows, the GitHub desktop app also installs a simple Bash shell, so these commands will work there as well.
 
 1. **Clone** the Balloonduino repository to your local workspace (make sure to specify your desired workspace location on your computer).
 
+Command Line Option:
         git clone https://github.com/UMDBPP/Balloonduino.git /path/to/your/workspace/
 
 2. Get to know the **branch**es for the repository you just cloned, and figure out which one you want to work on
 
+Command Line Option:
         git branch -a
 
 2. **Checkout** the branch you want to work on (this switches your local files to that branch)
 
+Command Line Option:
         git checkout branch-name
 
 3. After you make your changes (using your editor or IDE of choice), check the **status** of your changed files, and make sure you haven't made any unintended changes
 
+Command Line Option:
         git status
 
 4. **Commit** your changes (wrap them up into an easy delta) with a descriptive message
 
+Command Line Option:
         git commit -a -m "Here is a description of what I changed"
 
 5. **Pull** any changes or new branches other people have made and then **push** your own changes to GitHub (these are combined into the Sync button in the GUI). Make sure you are on the right branch or you may make unintentional changes to someone else's work!
 
+Command Line Option:
         git pull && git push
