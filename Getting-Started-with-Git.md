@@ -20,18 +20,18 @@ Install the [GitHub Desktop application](https://desktop.github.com/), then read
 
         git branch -a
 
-2. **Checkout** the branch you want to work on (this switches your local files to that branch).
+3. **Checkout** the branch you want to work on (this switches your local files to that branch).
 
         git checkout branch-name
 
-3. After you make your changes (using your editor or IDE of choice), check the **status** of your changed files, and make sure you haven't made any unintended changes.
+4. After you make your changes (using your editor or IDE of choice), check the **status** of your changed files, and make sure you haven't made any unintended changes.
 
         git status
 
-4. **Commit** your changes (wrap them up into an easy delta) with a descriptive message.
+5. **Commit** your changes (wrap them up into an easy delta) with a descriptive message.
 
         git commit -a -m "Here is a description of what I changed"
 
-5. **Pull** any changes or new branches other people have made and then **push** your own changes to GitHub (these are combined into the Sync button in the GUI). Make sure you are on the right branch or you may make unintentional changes to someone else's work!
+6. **Pull** any changes or new branches other people have made and then **push** your own changes to GitHub (these are combined into the Sync button in the GUI). Make sure you are on the right branch or you may make unintentional changes to someone else's work!
 
         git pull && git push
